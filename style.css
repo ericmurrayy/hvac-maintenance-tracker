@@ -4,3 +4,9 @@ footer .footer-links{display:flex;flex-wrap:wrap;column-gap:14px}
 footer .footer-links a{display:inline-flex;align-items:center;min-height:32px}
 @media(min-width:701px){#google-sheets-import{scroll-margin-top:8rem}}
 @media(min-width:701px){#sample-data{scroll-margin-top:8rem}}
+
+/* Let keyboard readers bypass the shared navigation. */
+.skip-to-content{position:fixed;inset-block-start:.75rem;inset-inline-start:.75rem;z-index:4;max-inline-size:calc(100% - 1.5rem);padding:.5rem .875rem;border-radius:.375rem;background:var(--mint);color:var(--navy);font-weight:800}
+.skip-to-content:not(:focus){clip-path:inset(50%)}
+.skip-to-content:focus{outline:3px solid var(--ink);outline-offset:3px}
+@media(min-width:701px){#main-content{scroll-margin-block-start:7rem}}
