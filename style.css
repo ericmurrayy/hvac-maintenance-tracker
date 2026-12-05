@@ -10,3 +10,5 @@ footer .footer-links a{display:inline-flex;align-items:center;min-height:32px}
 .skip-to-content:not(:focus){clip-path:inset(50%)}
 .skip-to-content:focus{outline:3px solid var(--ink);outline-offset:3px}
 @media(min-width:701px){#main-content{scroll-margin-block-start:7rem}}
+
+nav a[aria-current="page"]{color:var(--mint);font-weight:800;text-decoration:underline;text-underline-offset:.3em}

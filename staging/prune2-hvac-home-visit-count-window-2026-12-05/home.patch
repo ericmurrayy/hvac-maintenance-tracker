@@ -1,0 +1,5 @@
+--- a/index.html
++++ b/index.html
+@@ -5 +5 @@
+-<p>Promised visits minus delivered visits, per agreement. Season Dispatch shows unfinished visits with a Visit ID and a window end date, earliest due first. <a href="product.html#visit-workflow-heading">See how to log a promised visit</a>.</p>
++<p>Visits owed compares promised visits with completions logged in the rolling 365-day window through today; check the agreement before scheduling. Season Dispatch shows unfinished visits with a Visit ID and a window end date, earliest due first. <a href="product.html#visit-workflow-heading">See how to log a promised visit</a>.</p>
