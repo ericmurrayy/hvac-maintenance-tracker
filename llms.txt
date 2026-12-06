@@ -1,6 +1,6 @@
 # HVAC Maintenance Plan & Renewal Tracker
 
-> A manual spreadsheet organizer for HVAC maintenance agreements, renewal dates, and seasonal service visits owed, designed for 1–4 truck HVAC shops. One-time price of $29.00 USD for a license for one business to use and edit for internal work. Operated by Trade Teardown — Eric Murray, 331 Boston Rd, Chelmsford, MA 01824.
+> A manual spreadsheet organizer for HVAC maintenance agreements, renewal dates, and seasonal service visits owed. It is a fit for an office that needs a manual record of promised and completed visits; the Dashboard and Season Dispatch use the first 200 Visits Log rows. One-time price of $29.00 USD for a license for one business to use and edit for internal work. Operated by Trade Teardown — Eric Murray, 331 Boston Rd, Chelmsford, MA 01824.
 
 ## Key facts
 - Price: $29.00 USD one-time purchase.
