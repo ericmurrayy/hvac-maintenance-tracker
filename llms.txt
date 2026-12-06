@@ -1,0 +1,25 @@
+# HVAC Maintenance Plan & Renewal Tracker
+
+> A manual spreadsheet organizer for HVAC maintenance agreements, renewal dates, and seasonal service visits owed, designed for 1–4 truck HVAC shops. One-time price of $29.00 USD for a license for one business to use and edit for internal work. Operated by Trade Teardown — Eric Murray, 331 Boston Rd, Chelmsford, MA 01824.
+
+## Key facts
+- Price: $29.00 USD one-time purchase.
+- Format: .xlsx files (working file, full fictional worked example) and a 2-page Quick-Start PDF.
+- 9 formula-driven tabs: Dashboard, Customers, Equipment, Agreements, Visits Log, Season Dispatch, Renewals, Plan Pricing, Start Here.
+- Formulas and no macros: uses standard spreadsheet formulas, never macros. (Excel may open files read-only in Protected View; follow your organization's file-safety policy).
+- Prepared capacity: 200 prepared rows each for Customers, Equipment, Agreements, and Visits Log. Built-in Dashboard and Season Dispatch formulas monitor the first 200 Visits Log rows below the header.
+- Visits owed calculation: the visits-owed calculation compares visits per year against logged completions on that agreement across a rolling 365-day window through today; it is not calculated for an agreement's specific calendar term.
+- Google Sheets import qualification: compatibility with Google Sheets has not been verified for this workbook. If attempting import, choose Create new spreadsheet rather than overwriting an existing one, and verify formulas, dropdowns, and formatting before relying on it.
+- License: non-transferable license for one business to use and edit for internal operations. No resale, redistribution, or standalone re-hosting.
+- Refunds: 30-day refund window if files cannot be delivered or downloaded, will not open in supported software, or materially differ from the description; accidental duplicate purchases refunded in full; no refunds for working files matching description simply because no longer wanted.
+- Scope limits: not field-service software, an auto-dialer, a billing system, or legal/tax advice; does not send automated notifications or customer reminders.
+
+## Pages
+- [Overview](https://ericmurrayy.github.io/hvac-maintenance-tracker/): Summary of workbook organization, renewal tracking, and key features.
+- [Product walkthrough and tabs](https://ericmurrayy.github.io/hvac-maintenance-tracker/product.html): Detailed office workflow from promised visit to done, and tab-by-tab breakdown of all 9 tabs.
+- [Frequently Asked Questions](https://ericmurrayy.github.io/hvac-maintenance-tracker/faq.html): Answers on file delivery, format, macro safety, custom pricing, and row limits.
+- [About the operator](https://ericmurrayy.github.io/hvac-maintenance-tracker/about.html): Background on Trade Teardown and operator Eric Murray.
+- [Delivery and seller details](https://ericmurrayy.github.io/hvac-maintenance-tracker/contact.html): Order details guidance, file opening notes, and physical seller mailing address.
+- [Privacy Policy](https://ericmurrayy.github.io/hvac-maintenance-tracker/privacy.html): How order information, download links, and analytics are handled.
+- [Refund Policy](https://ericmurrayy.github.io/hvac-maintenance-tracker/refund.html): 30-day refund terms, replacement file policy, and non-refundable circumstances.
+- [Terms of Service](https://ericmurrayy.github.io/hvac-maintenance-tracker/terms.html): Purchase terms, single-business internal license grant, and disclaimers.
