@@ -12,3 +12,5 @@ footer .footer-links a{display:inline-flex;align-items:center;min-height:32px}
 @media(min-width:701px){#main-content{scroll-margin-block-start:7rem}}
 
 nav a[aria-current="page"]{color:var(--mint);font-weight:800;text-decoration:underline;text-underline-offset:.3em}
+/* Clear high-contrast keyboard focus ring across links and buttons. */
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px;border-radius:6px}
